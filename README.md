@@ -20,6 +20,10 @@ with a shared gateway that manages credentials, policies, guardrails, and availa
 The entire environment runs on rootless [Podman](https://podman.io/) and is configured independently
 of the host operating system.
 
+<!-- prettier-ignore -->
+> [!NOTE]
+> I only test this on an Intel x86 Linux machine.
+
 ## Architecture
 
 ```mermaid
@@ -164,7 +168,7 @@ functions in your configuration and calling these functions when a sandbox is ne
 will mount your git repository root as the project into the sandbox, or if no git project root is
 detected, the current directory. Only directories within your `$HOME` are supported.
 
-For bash:
+For bash (update the path to the `compose.yaml` file):
 
 ```bash
 pi-sandbox() {
@@ -183,13 +187,14 @@ pi-sandbox() {
     PI_WORKSPACE="$root" \
     PI_PROJECT_NAME="$project" \
         podman compose \
+             # TODO: update path to where you cloned the repository
             -f "$HOME/projects/agentic-factory/compose.yaml" \
             --profile agent \
             run --rm pi
 }
 ```
 
-For fish:
+For fish (update the path to the `compose.yaml` file):
 
 ```fish
 function pi-sandbox
@@ -205,7 +210,8 @@ function pi-sandbox
 
     env PI_WORKSPACE="$root" PI_PROJECT_NAME="$project" \
         podman compose \
-        -f ~/projects/agentic-factory/compose.yaml \
+        # TODO: update path to where you cloned the repository
+        -f $HOME/projects/agentic-factory/compose.yaml \
         --profile agent \
         run --rm pi
 end

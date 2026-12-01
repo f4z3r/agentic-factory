@@ -1,4 +1,4 @@
-FROM archlinux:base-20261122.0.629543@sha256:bddb91b7a73f31ed6be307fc8ec75e5dd59ff8ccf6c5a1bbb8205f14702c6b4a
+FROM archlinux:base-20261129.0.632636@sha256:5d5afbcdeaddc1d57f4ac5dcd65d71d9f4d68469aec2e5398ca9d1406548abc8
 
 RUN pacman --noconfirm -Suy nodejs-lts-krypton npm \
       sudo \

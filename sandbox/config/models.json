@@ -4,10 +4,36 @@
       "baseUrl": "http://agentgateway:4000/v1",
       "apiKey": "unused"
     },
-    "agentgateway": {
+    "gpt": {
       "baseUrl": "http://agentgateway:4000/v1",
-      "api": "openai-completions",
-      "apiKey": "unused"
+      "api": "openai-responses",
+      "apiKey": "unused",
+      "models": [
+        {
+          "id": "chatgpt/gpt-6-astra",
+          "name": "GPT 6 Astra (Pro)",
+          "contextWindow": 1000000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "chatgpt/gpt-6-sol",
+          "name": "GPT 6 Sol (Coding)",
+          "contextWindow": 1000000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "chatgpt/gpt-6-terra",
+          "name": "GPT 6 Terra (Writing)",
+          "contextWindow": 1000000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "chatgpt/gpt-6-luna",
+          "name": "GPT 6 Luna (Fast)",
+          "contextWindow": 1000000,
+          "maxTokens": 128000
+        }
+      ]
     }
   }
 }

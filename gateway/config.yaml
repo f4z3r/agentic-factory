@@ -18,6 +18,19 @@ llm:
       provider: openrouter
       params:
         apiKey: $OPENROUTER_API_KEY
+    - name: "chatgpt/*"
+      provider:
+        custom:
+          formats:
+            - type: responses
+      params:
+        baseUrl: "https://chatgpt.com/backend-api/codex"
+      auth:
+        key:
+          value:
+            file: /secrets/tokens/chatgpt-access-token
+      transformation:
+        model: llmRequest.model.stripPrefix("chatgpt/")
   policies:
     cors:
       allowOrigins:

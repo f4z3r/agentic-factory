@@ -134,6 +134,14 @@ These environment variables can be referenced in the agentgateway configuration,
 The `secrets/` directory is excluded from Git and never mounted into agent sandboxes. MCP-specific
 credentials are managed separately by their respective services.
 
+#### ChatGPT
+
+The setup provides an example on how to also use ChatGPT credentials to access models. For this you
+will need `codex` installed. You will find a `hack/codex-login.sh` script which performs a ChatGPT
+login and provides the token to agentgateway. Run the script using `bash hack/codex-login.sh`, which
+will ask you to authenticate to ChatGPT. Once this is done, the gateway should allow you to use
+`chatgpt/*` models.
+
 ### MCP Servers
 
 There are several MCPs configured by default. These are there mostly for reference. You will want to

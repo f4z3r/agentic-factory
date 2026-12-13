@@ -33,5 +33,8 @@ RUN mkdir -p /home/f4z3r/.local/share \
     && mkdir -p /home/f4z3r/.config/nvim/;
 
 COPY --chown=f4z3r:f4z3r ./assets/init.lua /home/f4z3r/.config/nvim/init.lua
+COPY --chmod=755 --chown=f4z3r:f4z3r ./assets/entrypoint.sh /usr/local/bin/entrypoint.sh
 
 WORKDIR /home/f4z3r/workspace
+
+ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]

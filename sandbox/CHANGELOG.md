@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.9.2] - 2026-12-14
+
+### <!-- 7 -->Dependencies
+- Update dependency @earendil-works/pi-coding-agent to v1.9.1 by @renovate[bot] in [#42](https://github.com/f4z3r/agentic-factory/pull/42)
+
 ## [0.9.1] - 2026-12-13
 
 ### <!-- 1 -->Bug Fixes
@@ -25,6 +30,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 ### <!-- 8 -->Miscellaneous Tasks
 - Restructure repository to contain a full agentic factory by @f4z3r
 
+[0.9.2]: https://github.com/f4z3r/agentic-factory/compare/v0.9.1...v0.9.2
 [0.9.1]: https://github.com/f4z3r/agentic-factory/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/f4z3r/agentic-factory/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/f4z3r/agentic-factory/compare/v0.7.0...v0.8.0

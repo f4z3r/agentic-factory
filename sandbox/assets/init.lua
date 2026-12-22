@@ -1,6 +1,9 @@
 vim.g.maplocalleader = "\\"
 vim.keymap.set("n", "<space>", "<nop>")
 vim.g.mapleader = " "
+vim.o.history = 100
+vim.o.undofile = true
+vim.cmd.packadd("nvim.undotree")
 
 -- Movement mappings
 local mappings = {
@@ -56,6 +59,9 @@ vim.keymap.set("n", "g#", "g#zz")
 
 -- easy update and close
 vim.keymap.set("n", "<leader>x", "<cmd>xa<cr>")
+
+-- undotree
+vim.keymap.set("n", "<leader>Tu", "<cmd>Undotree<cr>")
 
 -- easy paste in insert mode
 vim.keymap.set("i", "<c-r>", '<c-r>"')

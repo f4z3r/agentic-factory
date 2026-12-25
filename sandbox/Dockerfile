@@ -1,4 +1,4 @@
-FROM archlinux:base-20261213.0.638843@sha256:02487d5634a88ef78f93874fa4008dfd60c20cd785cb7dccb0757b130cf49662
+FROM archlinux:base-20261220.0.641360@sha256:4d20337386fe97f8da4f9815250ea19adbb813db31a8e2cf47d9c8dceefd6c7b
 
 RUN pacman --noconfirm -Suy nodejs-lts-krypton npm \
       sudo \
@@ -12,7 +12,7 @@ RUN pacman --noconfirm -Suy nodejs-lts-krypton npm \
       prettier \
       neovim \
       mise \
-    && npm install -g @earendil-works/pi-coding-agent@1.10.0 @wcj/html-to-markdown@2.1.1 \
+    && npm install -g @earendil-works/pi-coding-agent@1.11.0 @wcj/html-to-markdown@2.1.1 \
     && groupadd -g 100 f4z3r \
     && useradd -u 1000 -g 100 -m f4z3r \
     && usermod -aG wheel f4z3r \
